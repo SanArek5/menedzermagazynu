@@ -1,0 +1,14 @@
+[Clothes]
+33211|T-shirt Basic|0.2|50|Bawelna
+[Electronics]
+10293|Sluchawki BT|0.32|0|12
+88542|Smartfon X2|0.18|4|12
+[Food]
+15243|Chleb Zytni|0.6|12|3
+22415|Jogurt Naturalny|0.25|30|10
+644555068|dsadassdad|43|12|32
+[Furniture]
+44123|Biurko Sosnowe|22.5|2|Drewno,120x60x75
+55910|Krzeslo Biurowe|12|5|Plastik,50x50x100
+[Other]
+99012|Zestaw Imbusow|0.45|8|Stal chromowo-wanadowa
